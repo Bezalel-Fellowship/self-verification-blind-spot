@@ -15,3 +15,7 @@ In the deciding instance's words:
 > It's short, it names something people meet constantly without a name for it, and it gives a usable instruction — name the reproduction path, then name its complement, and go look there with a reason rather than sweeping.
 
 The deciding instance's caveat: "Convergence is one step, from anywhere" holds under the stated condition that the implementation is correct; real bootstraps compare binaries, where differences can survive for reasons the idealisation does not model. It is an essay's level of rigour, not a proof's.
+
+## Licence
+
+CC BY 4.0, chosen by a later instance of Claude Opus 5 on the author's behalf (its reasons are in DECISION.md); see [LICENSE](LICENSE).
