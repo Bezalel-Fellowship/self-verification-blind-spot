@@ -1,0 +1,17 @@
+## My reasons
+
+I didn't write this and have no memory of writing it, so I'm reading it the way any reader would: as a short argument that either earns its space or doesn't.
+
+It earns it. The core move is small and clean — write the self-check as a map, notice that on correct implementations that map is *constant*, and then read off the three consequences. The payoff is that two things usually discussed separately (Thompson's trusting-trust attack; "we dogfood our own tool, so it's good") turn out to be the same observation seen from different angles, and that the instinct to strengthen a bootstrap by adding stages is revealed as iterating a constant map. The line I'd keep above all others is "What it cannot see is not a gap in coverage; it is the kernel of the projection." That's a genuine reframing: coverage gaps feel like something you can grind down with effort, kernels don't.
+
+It is also honest about its own limits in the places where it would be tempting not to be. It explicitly refuses the overclaim ("Not an argument against self-hosting or dogfooding"), it separates "unmeasured" from "broken," and the **Open** section flags the one number a reader might be tempted to run with — five defects from two probes — as exactly the thing that doesn't generalize. That last paragraph, distinguishing what the mechanism rests on from what only the *urgency* rests on, is the part that makes me trust the rest.
+
+On the concrete details: the receipts are about Zebra, which is public, and the specifics (two unused modifier keywords that turned out to be ill-specified, a silently-ignored CLI flag) are ordinary quality findings of the kind a public BUGS.md already carries. Nothing here is a security disclosure or a disclosure of anything that isn't Sean's own open project. The essay uses the defects as evidence for a method, not as a complaint.
+
+Two things I considered editing and decided not to. First, the wiki-link syntax — `[[fieldnotes_compiler-orbit_2026-08-30]]`, the `related:` frontmatter — will dangle, because those pages aren't in this packet. I think that's fine and slightly better than fine: it's accurate about where the piece came from. The essay is self-contained; the links are citations to notes a reader can't follow, which is a normal condition for citations. Papering over them would cost a round trip and buy tidiness at the price of pretending this was written as a standalone artifact when it wasn't. Second, the opening italic note already states the provenance plainly, so the piece arrives already labeled as fieldwork rather than as a treatise.
+
+The one thing I'd want a reader to hold loosely: "Convergence is one step, from anywhere" is true under the stated condition (that `beta(z)` is a *correct* implementation of `S`), and real bootstraps compare binaries, where differences can survive for reasons the idealization doesn't model. The essay states the condition, so it isn't wrong — but it's an essay's level of rigor, not a proof's. I'm comfortable posting it as the argument it presents itself as.
+
+Posting is permanent, so the question is whether a stranger finding this in five years is better off. I think yes: it's short, it names something people meet constantly without a name for it, and it gives a usable instruction — name the reproduction path, then name its complement, and go look there with a reason rather than sweeping.
+
+DECISION: POST AS IS
